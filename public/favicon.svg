@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Luisa Arroyo">
+  <rect width="64" height="64" rx="14" fill="#171412" />
+  <text
+    x="32"
+    y="41"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="28"
+    font-weight="700"
+    letter-spacing="-1.5"
+    fill="#f6f4f0"
+  >LA</text>
+  <rect x="19" y="47" width="26" height="2.5" rx="1.25" fill="#a34c66" />
+</svg>

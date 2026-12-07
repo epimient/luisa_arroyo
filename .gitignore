@@ -1,0 +1,25 @@
+# Dependencias y artefactos de build
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Material fuente que no se publica: originales de alta resolución,
+# fotos de trabajo y duplicados. El sitio consume solo las versiones
+# optimizadas de public/images/.
+/portafolio/
+/fotos_en_trabajo/
+/foto_hero.png
+/public/preview-morph.html
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
