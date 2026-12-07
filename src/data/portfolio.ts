@@ -625,8 +625,8 @@ export const PHOTOS: PhotoItem[] = [
     title: 'Farol en el jardín',
     series: 'urbano',
     seriesLabel: 'Retro & Urbano',
-    width: 1376,
-    height: 768,
+    width: 768,
+    height: 1376,
     isPortraitSubject: true,
   },
   {
